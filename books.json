@@ -1,0 +1,130 @@
+[{
+  "_id": {
+    "$oid": "68e3caaab438678d317b1a4e"
+  },
+  "title": "Moby Dick",
+  "author": "Herman Melville",
+  "genre": "Adventure",
+  "published_year": 1851,
+  "price": 12.5,
+  "in_stock": false,
+  "pages": 635,
+  "publisher": "Harper & Brothers"
+},
+{
+  "_id": {
+    "$oid": "68e3cb6ab438678d317b1a50"
+  },
+  "title": "1984",
+  "author": "George Orwell",
+  "genre": "Dystopian",
+  "published_year": 1949,
+  "price": 10.99,
+  "in_stock": true,
+  "pages": 328,
+  "publisher": "Secker & Warburg"
+},
+{
+  "_id": {
+    "$oid": "68e3cb85b438678d317b1a52"
+  },
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "genre": "Fiction",
+  "published_year": 1925,
+  "price": 9.99,
+  "in_stock": true,
+  "pages": 180,
+  "publisher": "Charles Scribner's Sons"
+},
+{
+  "_id": {
+    "$oid": "68e3cbcdb438678d317b1a54"
+  },
+  "title": "Brave New World",
+  "author": "Aldous Huxley",
+  "genre": "Dystopian",
+  "published_year": 1932,
+  "price": 11.5,
+  "in_stock": false,
+  "pages": 311,
+  "publisher": "Chatto & Windus"
+},
+{
+  "_id": {
+    "$oid": "68e3cc19b438678d317b1a56"
+  },
+  "title": "The Hobbit",
+  "author": "J.R.R. Tolkien",
+  "genre": "Fantasy",
+  "published_year": 1937,
+  "price": 14.99,
+  "in_stock": true,
+  "pages": 310,
+  "publisher": "George Allen & Unwin"
+},
+{
+  "_id": {
+    "$oid": "68e3cc4db438678d317b1a58"
+  },
+  "title": "The Catcher in the Rye",
+  "author": "J.D. Salinger",
+  "genre": "Fiction",
+  "published_year": 1951,
+  "price": 8.99,
+  "in_stock": true,
+  "pages": 224,
+  "publisher": "Little, Brown and Company"
+},
+{
+  "_id": {
+    "$oid": "68e3cc75b438678d317b1a5a"
+  },
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "genre": "Romance",
+  "published_year": 1813,
+  "price": 7.99,
+  "in_stock": true,
+  "pages": 432,
+  "publisher": "T. Egerton, Whitehall"
+},
+{
+  "_id": {
+    "$oid": "68e3cca1b438678d317b1a5c"
+  },
+  "title": "The Lord of the Rings",
+  "author": "J.R.R. Tolkien",
+  "genre": "Fantasy",
+  "published_year": 1954,
+  "price": 19.99,
+  "in_stock": true,
+  "pages": 1178,
+  "publisher": "Allen & Unwin"
+},
+{
+  "_id": {
+    "$oid": "68e3ccd9b438678d317b1a5e"
+  },
+  "title": "Animal Farm",
+  "author": "George Orwell",
+  "genre": "Political Satire",
+  "published_year": 1945,
+  "price": 30,
+  "in_stock": false,
+  "pages": 112,
+  "publisher": "Secker & Warburg"
+},
+{
+  "_id": {
+    "$oid": "68e3cd04b438678d317b1a60"
+  },
+  "title": "The Alchemist",
+  "author": "Paulo Coelho",
+  "genre": "Fiction",
+  "published_year": 1988,
+  "price": 10.99,
+  "in_stock": true,
+  "pages": 197,
+  "publisher": "HarperOne"
+}]
